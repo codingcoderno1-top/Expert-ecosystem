@@ -88,10 +88,8 @@
   </div>
 
   <script>
-    const d1 = "https://drive.";
-    const d2 = "google.com";
-    const d3 = "/uc?export=download&id=1aEQ8kjXCRAnOzZlNTe9PuzS3iPGJCHr_";
-    document.getElementById("download-v2").href = d1 + d2 + d3;
+    const encodedUrl = "aHR0cHM6Ly9kcml2ZS5nb29nbGUuY29tL3VjP2V4cG9ydD1kb3dubG9hZCZpZD0xYUVROGtqWENSQW5PekpsTlRlOVB1elMzaVBHSkNIcl8=";
+    document.getElementById("download-v2").href = atob(encodedUrl);
   </script>
 </body>
 </html>
